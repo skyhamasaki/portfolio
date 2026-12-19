@@ -1,29 +1,26 @@
-// ===== 스크롤하면 섹션이 부드럽게 나타나는 효과 =====
-const sections = document.querySelectorAll(".section");
-sections.forEach((s) => s.classList.add("reveal"));
+// ===== 모바일 메뉴 열기/닫기 =====
+const menuBtn = document.querySelector(".menu-btn");
+const nav = document.querySelector(".nav");
+if (menuBtn) {
+  menuBtn.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open);
+    menuBtn.textContent = open ? "✕" : "☰";
+  });
+}
 
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("show");
-      revealObserver.unobserve(entry.target);
+// ===== 스크롤하면 부드럽게 나타나는 효과 =====
+const targets = document.querySelectorAll(".reveal");
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+    if (e.isIntersecting) {
+      e.target.classList.add("show");
+      io.unobserve(e.target);
     }
   });
-}, { threshold: 0.12 });
+}, { threshold: 0.1 });
+targets.forEach((t) => io.observe(t));
 
-sections.forEach((s) => revealObserver.observe(s));
-
-// ===== 지금 보고 있는 섹션의 메뉴에 색 표시 =====
-const navLinks = document.querySelectorAll(".nav a");
-
-const navObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      navLinks.forEach((a) => {
-        a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id);
-      });
-    }
-  });
-}, { rootMargin: "-45% 0px -50% 0px" });
-
-document.querySelectorAll("section[id]").forEach((s) => navObserver.observe(s));
+// ===== 푸터 연도 자동 표시 =====
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();

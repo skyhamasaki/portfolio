@@ -3,236 +3,113 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>이정현 | Combat Designer Portfolio</title>
+  <title>이정현 | Combat Designer</title>
   <meta name="description" content="전투 기획자 이정현의 포트폴리오" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- ===== 상단 메뉴 ===== -->
   <header class="header">
-    <a href="#intro" class="logo">JH<span>.</span>LEE</a>
-    <nav class="nav">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#case">Case</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="wrap">
+      <a href="index.html" class="logo">JH<span>.</span>LEE</a>
+      <button class="menu-btn" aria-label="메뉴" aria-expanded="false">☰</button>
+      <nav class="nav">
+        <a href="index.html" class="on">Work</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-
-    <!-- ===== 인트로 ===== -->
-    <section id="intro" class="intro">
-      <p class="eyebrow">COMBAT DESIGNER</p>
-      <h1 class="intro-title">
-        전투의 완성도를 채우는<br />
-        <em>퍼즐의 마지막 한 조각</em>,<br />
-        전투 기획자 <strong>이정현</strong>입니다.
-      </h1>
-      <p class="intro-desc">
-        라이브 서비스 중인 핵앤슬래시 게임 <b>언디셈버</b>에서 UE4 환경을 기반으로<br class="pc" />
-        플레이어 스킬, 몬스터 패턴, 전투 시스템과 밸런싱을 담당하고 있습니다.
-      </p>
-      <div class="intro-btns">
-        <a href="#case" class="btn">대표 사례 보기</a>
-        <a href="#contact" class="btn btn-outline">연락하기</a>
-      </div>
-      <a href="#about" class="scroll-hint" aria-label="아래로">↓</a>
-    </section>
-
-    <!-- ===== About ===== -->
-    <section id="about" class="section">
-      <h2 class="section-title"><span>01</span>About</h2>
-
-      <div class="about-grid">
-        <ul class="info-list">
-          <li><span>이름</span>이정현 (Jeonghyeon Lee)</li>
-          <li><span>직무</span>전투 기획 (Combat Design)</li>
-          <li><span>학력</span>남서울대학교 정보통신공학과 (2016 – 2022)</li>
-          <li><span>병역</span>육군 병장 만기제대</li>
-          <li><span>자격증</span>정보처리기사 (2021.08)</li>
-        </ul>
-
-        <div class="about-text">
-          <h3>전투를 선택한 이유</h3>
-          <p>
-            세계관과 그래픽이 첫인상을 결정한다면, 게임에 몰입하게 만드는 핵심은
-            캐릭터와 몬스터가 맞붙는 <b>전투</b>라고 생각합니다.
-          </p>
-          <p>
-            제가 만들고 싶은 전투는 화려한 연출에 그치지 않고,
-            <b>조작하는 순간의 감각 → 공략 과정의 판단 → 클리어 이후의 성취감</b>이
-            자연스럽게 이어지는 경험입니다.
-          </p>
+    <!-- ===== 히어로 ===== -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">COMBAT DESIGNER</p>
+        <h1>
+          전투의 완성도를 채우는<br />
+          <em>퍼즐의 마지막 한 조각</em>,<br />
+          전투 기획자 <strong>이정현</strong>입니다.
+        </h1>
+        <p>플레이어 스킬 · 몬스터 패턴 · 전투 시스템과 밸런싱을 설계합니다.</p>
+        <div class="hero-btns">
+          <a href="#work" class="btn">프로젝트 보기</a>
+          <a href="resume.html" class="btn btn-line">이력 보기</a>
+        </div>
+        <div class="hero-meta">
+          <div>현재<b>니즈게임즈 · 언디셈버</b></div>
+          <div>분야<b>전투 기획</b></div>
+          <div>엔진<b>Unreal Engine 4</b></div>
         </div>
       </div>
-
-      <h3 class="sub-title">업무 강점</h3>
-      <div class="strengths">
-        <article class="strength">
-          <span class="num">01</span>
-          <h4>시장 트렌드 분석과 적용</h4>
-          <p>인기 게임을 직접 플레이하며 재미 요소를 분석하고, 프로젝트의 방향성과 시스템에 맞게 재해석해 적용합니다.</p>
-        </article>
-        <article class="strength">
-          <span class="num">02</span>
-          <h4>책임감 있는 마무리</h4>
-          <p>업무를 완료하는 데 그치지 않고 결과물의 완성도까지 책임지며, 문제 상황에서도 끝까지 개선 방향을 찾습니다.</p>
-        </article>
-        <article class="strength">
-          <span class="num">03</span>
-          <h4>협업을 통한 기획 완성</h4>
-          <p>기획 의도를 명확히 공유하고 기술적 제약을 함께 고려해, 실제 서비스가 가능한 결과물로 완성합니다.</p>
-        </article>
-        <article class="strength">
-          <span class="num">04</span>
-          <h4>전투 흐름을 고려한 설계</h4>
-          <p>전투 시스템, 스킬, 성장 밸런스의 흐름을 자연스럽게 연계하고 콘텐츠 전반의 플레이 경험을 고려합니다.</p>
-        </article>
-      </div>
     </section>
 
-    <!-- ===== Experience ===== -->
-    <section id="experience" class="section">
-      <h2 class="section-title"><span>02</span>Experience</h2>
+    <!-- ===== 프로젝트 목록 ===== -->
+    <section id="work" class="wrap">
+      <div class="section-head reveal">
+        <h2>Selected Work</h2>
+        <p>카드를 누르면 상세 페이지로 이동합니다.</p>
+      </div>
 
-      <div class="timeline">
-        <article class="job">
-          <p class="job-date">2023.12 – 현재</p>
-          <div>
-            <h3>니즈게임즈㈜ <small>기획 / 콘텐츠팀</small></h3>
-            <p class="job-role">언디셈버 전투 기획</p>
-            <ul>
-              <li>UE4 기반 전투 콘텐츠 설계</li>
-              <li>플레이어 스킬 및 몬스터 패턴 제작</li>
-              <li>전투 시스템 및 밸런싱</li>
-              <li>직군 간 협업 및 개발 이슈 관리</li>
-            </ul>
+      <div class="work-grid">
+        <a href="project-teneo.html" class="work reveal">
+          <div class="cover">
+            <!-- 대표 이미지: images/teneo.jpg 를 넣으면 표시돼요 -->
+            <img src="images/teneo.jpg" alt="" onerror="this.remove()" />
+            <p class="cover-title"><small>CASE STUDY</small>테네오 레이드<br />개선</p>
           </div>
-        </article>
-
-        <article class="job">
-          <p class="job-date">2021.11 – 2023.04</p>
-          <div>
-            <h3>㈜이트라이브 <small>스마트테크놀로지팀</small></h3>
-            <p class="job-role">백엔드 웹 프로그래머</p>
-            <ul>
-              <li>Java, STS4 기반 웹 구축 및 유지보수</li>
-              <li>유저 데이터베이스 관리</li>
-              <li>기술 직군 협업 및 운영</li>
-            </ul>
+          <div class="work-body">
+            <h3>테네오 레이드 개선</h3>
+            <p>‘맞딜’로 고착된 레이드를 디버프 즉사 기믹과 원거리 추적 패턴으로 다시 ‘공략하는 전투’로 바꾼 사례</p>
+            <ul class="tags"><li>레이드 설계</li><li>보스 패턴</li><li>로그 분석</li></ul>
+            <span class="work-more">자세히 보기 →</span>
           </div>
-        </article>
+        </a>
+
+        <a href="project-undecember.html" class="work reveal">
+          <div class="cover alt">
+            <img src="images/undecember.jpg" alt="" onerror="this.remove()" />
+            <p class="cover-title"><small>LIVE SERVICE</small>언디셈버<br />전투 기획</p>
+          </div>
+          <div class="work-body">
+            <h3>언디셈버 전투 기획</h3>
+            <p>라이브 서비스 중인 핵앤슬래시 게임에서 플레이어 스킬, 몬스터 패턴, 전투 시스템과 밸런싱 담당</p>
+            <ul class="tags"><li>UE4</li><li>스킬 · 몬스터</li><li>밸런싱</li></ul>
+            <span class="work-more">자세히 보기 →</span>
+          </div>
+        </a>
       </div>
     </section>
 
-    <!-- ===== Case Study ===== -->
-    <section id="case" class="section">
-      <h2 class="section-title"><span>03</span>Case Study</h2>
-
-      <div class="case-head">
-        <p class="eyebrow">UNDECEMBER · RAID</p>
-        <h3>테네오 레이드 개선</h3>
-        <p class="case-quote">“재미는 감각에서 출발하고, 완성도는 구조와 검증으로 높입니다.”</p>
-      </div>
-
-      <div class="steps">
-        <article class="step">
-          <span class="step-tag">01 · 문제 발견</span>
-          <p>신규 레이드 제작을 위해 플레이 로그를 분석한 결과, 기존 레이드의 클리어율이 의도보다 <b>비정상적으로 높은</b> 점을 파악했습니다.</p>
-        </article>
-        <article class="step">
-          <span class="step-tag">02 · 원인 분석</span>
-          <p>누적 업데이트로 방어 스탯을 높이기 쉬워지며 패턴 공략 대신 <b>‘맞딜’ 플레이</b>가 고착되었고, 안정적인 <b>원거리 스킬</b>로 사용량이 편중되어 긴장감과 성취감이 약해져 있었습니다.</p>
-        </article>
-        <article class="step">
-          <span class="step-tag">03 · 전투 설계</span>
-          <ul>
-            <li>피격 시 디버프가 중첩되고, 일정 중첩 이상이면 <b>즉사</b>하는 기믹 추가</li>
-            <li>불쾌감을 줄이도록 <b>패턴 공략으로 디버프 해제</b> → 패턴을 수행할 명확한 이유 제공</li>
-            <li>근접 대상 우선이던 AI 대신 <b>원거리 대상을 우선 추적</b>하는 보스 패턴으로 원거리 딜러 견제</li>
-          </ul>
-        </article>
-        <article class="step">
-          <span class="step-tag">04 · 결과</span>
-          <ul>
-            <li>‘맞딜’ 방식으로는 클리어가 어려워지고, 패턴 숙지 후 클리어 흐름이 안정화</li>
-            <li>원거리 스킬 사용량 감소, 근거리 스킬 사용량 증가</li>
-            <li>초기 거부감 이후 <b>공략의 성취감</b>에 대한 긍정적 반응 확보</li>
-          </ul>
-        </article>
-        <article class="step step-wide">
-          <span class="step-tag">05 · 배운 점</span>
-          <p>플레이어의 행동과 선택을 바꾸는 설계가 전투의 재미와 난이도를 좌우한다는 것, 그리고 기획은 구현 이후에도 <b>플레이 로그와 유저 반응으로 검증하고 보완</b>하며 완성된다는 것을 배웠습니다.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ===== Skills ===== -->
-    <section id="skills" class="section">
-      <h2 class="section-title"><span>04</span>Skills</h2>
-
-      <div class="skill-groups">
-        <div class="skill-group">
-          <h3>전투 기획</h3>
-          <ul>
-            <li>UE4 블루프린트 · 몽타주를 활용한 전반적인 전투 작업</li>
-            <li>몬스터 패턴 · 플레이어 스킬 · 전투 시스템 및 밸런싱</li>
-            <li>PowerPoint 기획서 작성</li>
-            <li>Excel 기획서 및 데이터 작업</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>협업</h3>
-          <ul>
-            <li>Asana, Slack 기반 일정 관리 및 협업</li>
-            <li>Jira, P4V 기반 이슈 트래킹 및 개발 히스토리 관리</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>기타</h3>
-          <ul>
-            <li>Premiere Pro로 스킬 · 몬스터 전투 영상 편집</li>
-            <li>Java 백엔드 개발 경험</li>
-          </ul>
+    <!-- ===== 짧은 소개 ===== -->
+    <section class="wrap">
+      <div class="home-about reveal">
+        <h2>재미는 감각에서 출발하고,<br />완성도는 구조와 검증으로<br />높입니다.</h2>
+        <div>
+          <p>기존 시스템과의 시너지, 조작감과 연출, 밸런스를 함께 고려해 기획합니다. 개발 이후에도 플레이 로그와 유저 피드백으로 의도한 재미가 실제로 전달되는지 검증하고 보완합니다.</p>
+          <a href="about.html" class="btn btn-line">About 더 보기 →</a>
         </div>
       </div>
-
-      <ul class="tags">
-        <li>Unreal Engine 4</li><li>Blueprint</li><li>Montage</li><li>Excel</li>
-        <li>PowerPoint</li><li>Jira</li><li>Perforce</li><li>Asana</li>
-        <li>Slack</li><li>Premiere Pro</li><li>Java</li>
-      </ul>
     </section>
-
-    <!-- ===== Vision ===== -->
-    <section id="vision" class="section">
-      <h2 class="section-title"><span>05</span>Vision</h2>
-      <p class="vision-lead">프로젝트의 핵심 재미를 실제 전투 경험으로 구현하겠습니다.</p>
-      <div class="vision-steps">
-        <div><b>빠른 적응</b><p>기존 기획서와 데이터, 개발 히스토리를 검토해 전투의 방향성과 설계 의도를 빠르게 파악합니다.</p></div>
-        <div><b>주도적인 콘텐츠 설계</b><p>콘텐츠가 제공할 경험을 정의하고, 수치 조정을 넘어 다양한 관점에서 개선을 제안합니다.</p></div>
-        <div><b>전투 방향성을 이끄는 리더십</b><p>쌓아온 경험과 데이터를 바탕으로 프로젝트 전체의 전투 방향성을 제시하는 기획자로 성장합니다.</p></div>
-      </div>
-    </section>
-
-    <!-- ===== Contact ===== -->
-    <section id="contact" class="section contact">
-      <h2 class="section-title"><span>06</span>Contact</h2>
-      <p>함께 몰입감 있는 전투를 만들고 싶다면 언제든 연락 주세요.</p>
-      <a href="mailto:skyhamasaki1@gmail.com" class="contact-mail">skyhamasaki1@gmail.com</a>
-      <div class="contact-links">
-        <a href="mailto:skyhamasaki1@gmail.com" class="btn">Email</a>
-        <a href="https://github.com/skyhamasaki" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-      </div>
-    </section>
-
   </main>
 
-  <footer class="footer">© 2026 Jeonghyeon Lee. All rights reserved.</footer>
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer-cta">
+        <div>
+          <p>함께 몰입감 있는 전투를 만들고 싶다면</p>
+          <a href="mailto:skyhamasaki1@gmail.com" class="mail">skyhamasaki1@gmail.com</a>
+        </div>
+        <a href="mailto:skyhamasaki1@gmail.com" class="btn">메일 보내기</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Jeonghyeon Lee</span>
+        <a href="https://github.com/skyhamasaki" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>

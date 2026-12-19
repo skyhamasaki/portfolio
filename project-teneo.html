@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>테네오 레이드 개선 | 이정현</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="wrap">
+      <a href="index.html" class="logo">JH<span>.</span>LEE</a>
+      <button class="menu-btn" aria-label="메뉴" aria-expanded="false">☰</button>
+      <nav class="nav">
+        <a href="index.html" class="on">Work</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head">
+      <a href="index.html#work" class="back">← 프로젝트 목록</a>
+      <p class="eyebrow">CASE STUDY · UNDECEMBER</p>
+      <h1>테네오 레이드 개선</h1>
+      <p>패턴 공략 없이 ‘맞딜’로 클리어되던 레이드를, 플레이어가 패턴을 수행해야 할 이유가 있는 전투로 다시 설계했습니다.</p>
+
+      <div class="meta-grid">
+        <div><span>ROLE</span><b>전투 기획</b></div>
+        <div><span>GAME</span><b>언디셈버 (라이브 서비스)</b></div>
+        <div><span>SCOPE</span><b>레이드 기믹 · 보스 패턴</b></div>
+        <div><span>TOOLS</span><b>UE4 · 플레이 로그 · Excel</b></div>
+      </div>
+    </section>
+
+    <section class="block two-col reveal">
+      <h2><small>01</small>문제 발견</h2>
+      <div class="prose">
+        <p>신규 레이드를 만들기 위해 플레이 로그를 분석하던 중, 기존 레이드의 클리어율이 <b>의도보다 비정상적으로 높다</b>는 점을 발견했습니다.</p>
+        <p>난이도가 의도대로 반영되고 있는지, 그리고 높은 클리어율의 원인이 무엇인지 확인이 필요하다고 판단했습니다.</p>
+      </div>
+    </section>
+
+    <section class="block two-col reveal">
+      <h2><small>02</small>원인 분석</h2>
+      <div class="cards">
+        <div class="card">
+          <h3><span>A</span>‘맞딜’ 플레이 고착</h3>
+          <p>누적된 업데이트로 방어 스탯을 올리기 쉬워지면서, 패턴을 공략하지 않고 맞으면서 딜하는 방식이 굳어져 있었습니다.</p>
+        </div>
+        <div class="card">
+          <h3><span>B</span>원거리 스킬 편중</h3>
+          <p>상대적으로 안정적으로 딜할 수 있는 원거리 계열 스킬에 사용량이 몰려 있었습니다.</p>
+        </div>
+      </div>
+      <div></div>
+      <p class="callout" style="margin-top:14px">결과적으로 레이드의 <b>긴장감</b>과 <b>공략 성취감</b>이 약해져 있었습니다.</p>
+    </section>
+
+    <section class="block two-col reveal">
+      <h2><small>03</small>전투 설계</h2>
+      <div>
+        <div class="cards">
+          <div class="card">
+            <h3><span>①</span>중첩 디버프 + 즉사 기믹</h3>
+            <p>피격될 때마다 디버프가 쌓이고, 일정 수준 이상 쌓이면 즉사합니다. ‘맞딜’이 더 이상 정답이 되지 않도록 했습니다.</p>
+          </div>
+          <div class="card">
+            <h3><span>②</span>패턴 공략으로 디버프 해제</h3>
+            <p>즉사의 불쾌감을 줄이기 위해 패턴을 공략하면 디버프를 지울 수 있게 해, 패턴을 수행할 <b>명확한 이유</b>를 만들었습니다.</p>
+          </div>
+          <div class="card">
+            <h3><span>③</span>원거리 대상 우선 추적</h3>
+            <p>가까운 대상을 먼저 공격하던 기존 AI 대신, 원거리 대상을 우선 추적하는 보스 패턴으로 원거리 딜러를 견제했습니다.</p>
+          </div>
+          <div class="card">
+            <h3><span>◎</span>설계 의도</h3>
+            <p>기획 의도를 강요하지 않고, 플레이어가 스스로 판단하고 선택한 결과가 의도한 재미로 이어지도록 구성했습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block two-col reveal">
+      <h2><small>04</small>결과</h2>
+      <div>
+        <div class="result-row">
+          <div class="result"><span class="arrow">✕</span><b>‘맞딜’ 클리어 어려워짐</b><p>패턴을 익힌 뒤에는 클리어 흐름이 안정화</p></div>
+          <div class="result"><span class="arrow">↓</span><b>원거리 스킬 사용량 감소</b><p>스킬 사용 편중 완화</p></div>
+          <div class="result"><span class="arrow">↑</span><b>근거리 스킬 사용량 증가</b><p>다양한 플레이 방식 유도</p></div>
+        </div>
+        <div class="prose">
+          <p>초기에는 기존 공략과 다른 진행 방식에 거부감을 보이는 반응도 있었지만, 안정화된 뒤에는 <b>공략의 성취감</b>과 익숙해질수록 느끼는 재미에 대한 긍정적인 반응을 얻었습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block two-col reveal">
+      <h2><small>05</small>배운 점</h2>
+      <div class="prose">
+        <p>플레이어의 행동과 선택을 바꾸는 설계가 전투의 재미와 난이도를 좌우한다는 것을 경험했습니다.</p>
+        <p>또한 플레이 로그와 데이터로 문제를 찾고 실제 플레이에서 원인을 확인하는 분석의 중요성, 그리고 기획은 구현 이후에도 <b>검증하고 보완하는 과정</b>을 거쳐 완성된다는 것을 배웠습니다.</p>
+      </div>
+    </section>
+
+    <a href="project-undecember.html" class="next">
+      <div><span>다음 프로젝트</span><b>언디셈버 전투 기획</b></div>
+      <i>→</i>
+    </a>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer-cta">
+        <div>
+          <p>함께 몰입감 있는 전투를 만들고 싶다면</p>
+          <a href="mailto:skyhamasaki1@gmail.com" class="mail">skyhamasaki1@gmail.com</a>
+        </div>
+        <a href="mailto:skyhamasaki1@gmail.com" class="btn">메일 보내기</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Jeonghyeon Lee</span>
+        <a href="https://github.com/skyhamasaki" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
