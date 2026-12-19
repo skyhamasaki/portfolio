@@ -24,7 +24,6 @@
   </header>
 
   <main>
-    <!-- ===== 히어로 ===== -->
     <section class="hero">
       <div class="wrap">
         <p class="eyebrow">COMBAT DESIGNER</p>
@@ -33,9 +32,9 @@
           <em>퍼즐의 마지막 한 조각</em>,<br />
           전투 기획자 <strong>이정현</strong>입니다.
         </h1>
-        <p>플레이어 스킬 · 몬스터 패턴 · 전투 시스템과 밸런싱을 설계합니다.</p>
+        <p>전투 콘텐츠 설계부터 구현 검증과 라이브 개선까지 담당합니다.</p>
         <div class="hero-btns">
-          <a href="#work" class="btn">프로젝트 보기</a>
+          <a href="#work" class="btn">업무 보기</a>
           <a href="resume.html" class="btn btn-line">이력 보기</a>
         </div>
         <div class="hero-meta">
@@ -46,44 +45,84 @@
       </div>
     </section>
 
-    <!-- ===== 프로젝트 목록 ===== -->
     <section id="work" class="wrap">
       <div class="section-head reveal">
-        <h2>Selected Work</h2>
-        <p>카드를 누르면 상세 페이지로 이동합니다.</p>
+        <h2>Featured Case Study</h2>
       </div>
+      <a href="project-teneo.html" class="work featured reveal">
+        <div class="cover" data-img="media/teneo/cover" data-fallback="media/teneo/screen">
+          <p class="cover-title"><small>CASE STUDY</small>테네오 레이드 개선</p>
+        </div>
+        <div class="work-body">
+          <h3>‘맞딜’로 고착된 레이드를 다시 ‘공략하는 전투’로</h3>
+          <p>플레이 로그로 비정상적인 클리어율을 발견하고, 디버프 즉사 기믹과 원거리 추적 패턴으로 레이드를 재설계한 과정입니다.</p>
+          <ul class="tags"><li>레이드 설계</li><li>보스 패턴</li><li>로그 분석</li></ul>
+          <span class="work-more">케이스 스터디 보기 →</span>
+        </div>
+      </a>
 
-      <div class="work-grid">
-        <a href="project-teneo.html" class="work reveal">
-          <div class="cover">
-            <!-- 대표 이미지: images/teneo.jpg 를 넣으면 표시돼요 -->
-            <img src="images/teneo.jpg" alt="" onerror="this.remove()" />
-            <p class="cover-title"><small>CASE STUDY</small>테네오 레이드<br />개선</p>
+      <div class="section-head reveal" style="margin-top:90px">
+        <h2>주요 업무</h2>
+        <p>언디셈버 · 2023.12 – 현재</p>
+      </div>
+      <div class="work-grid three">
+        <a href="project-monster.html" class="work reveal">
+          <div class="cover" data-img="media/01-monster/cover" data-fallback="media/01-monster/screen">
+            <p class="cover-title"><small>01</small>몬스터 기획 및 제작</p>
           </div>
           <div class="work-body">
-            <h3>테네오 레이드 개선</h3>
-            <p>‘맞딜’로 고착된 레이드를 디버프 즉사 기믹과 원거리 추적 패턴으로 다시 ‘공략하는 전투’로 바꾼 사례</p>
-            <ul class="tags"><li>레이드 설계</li><li>보스 패턴</li><li>로그 분석</li></ul>
-            <span class="work-more">자세히 보기 →</span>
+            <p>일반 ~ 보스 몬스터의 패턴 · AI · 연출 설계</p>
+            <ul class="tags"><li>보스 패턴</li><li>AI</li><li>연출</li></ul>
           </div>
         </a>
-
-        <a href="project-undecember.html" class="work reveal">
-          <div class="cover alt">
-            <img src="images/undecember.jpg" alt="" onerror="this.remove()" />
-            <p class="cover-title"><small>LIVE SERVICE</small>언디셈버<br />전투 기획</p>
+        <a href="project-skill.html" class="work reveal">
+          <div class="cover alt" data-img="media/02-skill/cover" data-fallback="media/02-skill/screen">
+            <p class="cover-title"><small>02</small>신규 스킬 기획 및 개발</p>
           </div>
           <div class="work-body">
-            <h3>언디셈버 전투 기획</h3>
-            <p>라이브 서비스 중인 핵앤슬래시 게임에서 플레이어 스킬, 몬스터 패턴, 전투 시스템과 밸런싱 담당</p>
-            <ul class="tags"><li>UE4</li><li>스킬 · 몬스터</li><li>밸런싱</li></ul>
-            <span class="work-more">자세히 보기 →</span>
+            <p>스킬 콘셉트 · 메커니즘 설계와 빌드 선택지 확장</p>
+            <ul class="tags"><li>스킬 콘셉트</li><li>메커니즘</li><li>빌드</li></ul>
+          </div>
+        </a>
+        <a href="project-system.html" class="work reveal">
+          <div class="cover" data-img="media/03-system/cover" data-fallback="media/03-system/screen">
+            <p class="cover-title"><small>03</small>전투 시스템 확장</p>
+          </div>
+          <div class="work-body">
+            <p>차지 시스템 · 공격 기준점 변경 기능 설계</p>
+            <ul class="tags"><li>시스템 설계</li><li>기능 명세</li><li>UE4 노티파이</li></ul>
+          </div>
+        </a>
+        <a href="project-item.html" class="work reveal">
+          <div class="cover alt" data-img="media/04-item/cover" data-fallback="media/04-item/screen">
+            <p class="cover-title"><small>04</small>스킬 메커니즘을 바꾸는 전용 아이템</p>
+          </div>
+          <div class="work-body">
+            <p>스킬 메커니즘을 바꾸는 아이템과 조합 설계</p>
+            <ul class="tags"><li>아이템 설계</li><li>빌드 다양성</li><li>시너지</li></ul>
+          </div>
+        </a>
+        <a href="project-balance.html" class="work reveal">
+          <div class="cover" data-img="media/05-balance/cover" data-fallback="media/05-balance/screen">
+            <p class="cover-title"><small>05</small>스킬 밸런스 분석 및 조정</p>
+          </div>
+          <div class="work-body">
+            <p>사용 로그 분석 · 성능 조정 · 패치 이후 검증</p>
+            <ul class="tags"><li>로그 분석</li><li>밸런싱</li><li>메타 순환</li></ul>
+          </div>
+        </a>
+        <a href="project-live.html" class="work reveal">
+          <div class="cover alt" data-img="media/06-live/cover" data-fallback="media/06-live/screen">
+            <p class="cover-title"><small>06</small>라이브 콘텐츠 제작 및 개선</p>
+          </div>
+          <div class="work-body">
+            <p>신규 콘텐츠 제작 · 데이터 기반 개선 · 이슈 대응</p>
+            <ul class="tags"><li>콘텐츠 설계</li><li>데이터 기반 개선</li><li>라이브 운영</li></ul>
           </div>
         </a>
       </div>
     </section>
 
-    <!-- ===== 짧은 소개 ===== -->
     <section class="wrap">
       <div class="home-about reveal">
         <h2>재미는 감각에서 출발하고,<br />완성도는 구조와 검증으로<br />높입니다.</h2>

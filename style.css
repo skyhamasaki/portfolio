@@ -212,6 +212,62 @@ b, strong { color: #fff; font-weight: 700; }
 .footer-bottom { display: flex; justify-content: space-between; color: var(--sub); font-size: 13px; padding-top: 24px; border-top: 1px solid var(--line); }
 .footer-bottom a:hover { color: var(--point); }
 
+/* ---------- 홈: 3열 카드 / 대표 사례 ---------- */
+.work-grid.three { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.work-grid.three .cover-title { font-size: clamp(20px, 2.2vw, 25px); }
+.work-grid.three .work-body p { margin-bottom: 12px; }
+.work.featured { display: grid; grid-template-columns: 1.15fr 1fr; }
+.work.featured .cover { aspect-ratio: auto; min-height: 300px; }
+.work.featured .work-body { padding: 34px 34px; align-self: center; }
+.work.featured h3 { font-size: 22px; margin-bottom: 10px; }
+.cover.has-img::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(10, 11, 14, 0.92), rgba(10, 11, 14, 0.1) 60%);
+}
+.cover.has-img .cover-title { z-index: 1; }
+.cover img { transition: transform 0.5s; }
+.work:hover .cover img { transform: scale(1.04); }
+
+/* ---------- 영상 · 이미지 갤러리 ---------- */
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 56px 0 10px; }
+.gallery:not(:has(.loaded)) { display: none; }
+.media { display: none; margin: 0; }
+.media.loaded { display: block; }
+.media.wide { grid-column: 1 / -1; }
+.media img, .media video, .media iframe {
+  display: block; width: 100%; border-radius: 12px;
+  border: 1px solid var(--line); background: #000;
+}
+.media img { cursor: zoom-in; }
+.media iframe { aspect-ratio: 16 / 9; height: auto; }
+.media figcaption { color: var(--sub); font-size: 13.5px; margin-top: 8px; }
+.media figcaption::before { content: "▲ "; color: var(--point); font-size: 10px; }
+
+.lightbox {
+  position: fixed; inset: 0; z-index: 50; display: none;
+  background: rgba(0, 0, 0, 0.88); padding: 4vw; cursor: zoom-out;
+  flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+}
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 100%; max-height: 85vh; border-radius: 8px; }
+.lightbox p { color: var(--sub); font-size: 14px; }
+
+/* ---------- 이전 / 다음 ---------- */
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 20px 0 100px; }
+.pager a {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 24px 26px; transition: 0.25s;
+}
+.pager a:hover { border-color: var(--point); }
+.pager span { display: block; color: var(--sub); font-size: 13px; margin-bottom: 4px; }
+.pager b { font-size: 17px; }
+.pager-next { text-align: right; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chips li {
+  padding: 10px 18px; border-radius: 8px; font-weight: 600;
+  background: var(--card); border: 1px solid var(--line);
+}
+
 /* ---------- 스크롤 등장 효과 ---------- */
 .reveal { opacity: 0; transform: translateY(28px); transition: 0.7s ease; }
 .reveal.show { opacity: 1; transform: none; }
@@ -225,6 +281,9 @@ b, strong { color: #fff; font-weight: 700; }
   .skill-cols, .goals, .result-row { grid-template-columns: 1fr; }
   .goals div + div { border-left: 0; padding-left: 0; }
   .home-about { grid-template-columns: 1fr; gap: 20px; }
+  .work-grid.three { grid-template-columns: 1fr 1fr; }
+  .work.featured { grid-template-columns: 1fr; }
+  .work.featured .cover { min-height: 220px; }
 }
 @media (max-width: 700px) {
   .menu-btn { display: block; }
@@ -236,7 +295,9 @@ b, strong { color: #fff; font-weight: 700; }
   .nav a { padding: 14px 6vw; border-top: 1px solid var(--line); }
   .nav a.on::after { display: none; }
   .nav a.on { color: var(--point); }
-  .work-grid, .cards, .flow { grid-template-columns: 1fr; }
+  .work-grid, .work-grid.three, .cards, .flow, .gallery, .pager { grid-template-columns: 1fr; }
+  .pager-next { text-align: left; }
+  .work.featured .work-body { padding: 22px 24px 26px; }
   .row { grid-template-columns: 1fr; gap: 4px; }
   .hero { padding: 80px 0 70px; }
   .page-head { padding: 60px 0 36px; }
