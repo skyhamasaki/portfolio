@@ -234,6 +234,8 @@ b, strong { color: #fff; font-weight: 700; }
 .media { display: none; margin: 0; }
 .media.loaded { display: block; }
 .media.wide { grid-column: 1 / -1; }
+/* 보이는 항목이 하나뿐이면 전체 너비로 */
+.gallery:not(:has(.loaded ~ .loaded)) .loaded { grid-column: 1 / -1; }
 .media img, .media video, .media iframe {
   display: block; width: 100%; border-radius: 12px;
   border: 1px solid var(--line); background: #000;
